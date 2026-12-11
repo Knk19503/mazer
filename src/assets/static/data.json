@@ -1,0 +1,606 @@
+{
+ "store": "Sample Store",
+ "currency": "INR",
+ "orders": [
+  {
+   "id": "ORD-1001",
+   "date": "2026-06-01",
+   "customer": "Ishaan",
+   "product": "Water Bottle",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 499,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1002",
+   "date": "2026-06-04",
+   "customer": "Diya",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 3,
+   "amount": 2697,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1003",
+   "date": "2026-06-07",
+   "customer": "Meera",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 3,
+   "amount": 2697,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1004",
+   "date": "2026-06-10",
+   "customer": "Diya",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 2,
+   "amount": 2598,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1005",
+   "date": "2026-06-13",
+   "customer": "Aarav",
+   "product": "Backpack",
+   "category": "Accessories",
+   "quantity": 2,
+   "amount": 3598,
+   "status": "Pending"
+  },
+  {
+   "id": "ORD-1006",
+   "date": "2026-06-16",
+   "customer": "Aarav",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1007",
+   "date": "2026-06-19",
+   "customer": "Meera",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 1299,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1008",
+   "date": "2026-06-22",
+   "customer": "Ishaan",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 2,
+   "amount": 6998,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1009",
+   "date": "2026-06-25",
+   "customer": "Rohan",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 3,
+   "amount": 2697,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1010",
+   "date": "2026-06-28",
+   "customer": "Diya",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 1,
+   "amount": 349,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1011",
+   "date": "2026-07-01",
+   "customer": "Sara",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 1,
+   "amount": 349,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1012",
+   "date": "2026-07-04",
+   "customer": "Aarav",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 1,
+   "amount": 349,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1013",
+   "date": "2026-07-07",
+   "customer": "Ishaan",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 3,
+   "amount": 3897,
+   "status": "Pending"
+  },
+  {
+   "id": "ORD-1014",
+   "date": "2026-07-10",
+   "customer": "Anaya",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 3,
+   "amount": 3897,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1015",
+   "date": "2026-07-13",
+   "customer": "Meera",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 3499,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1016",
+   "date": "2026-07-16",
+   "customer": "Anaya",
+   "product": "Water Bottle",
+   "category": "Home",
+   "quantity": 3,
+   "amount": 1497,
+   "status": "Pending"
+  },
+  {
+   "id": "ORD-1017",
+   "date": "2026-07-19",
+   "customer": "Rohan",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 2,
+   "amount": 698,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1018",
+   "date": "2026-07-22",
+   "customer": "Ishaan",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1019",
+   "date": "2026-07-25",
+   "customer": "Anaya",
+   "product": "Water Bottle",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 499,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1020",
+   "date": "2026-07-28",
+   "customer": "Sara",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 1,
+   "amount": 349,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1021",
+   "date": "2026-07-31",
+   "customer": "Anaya",
+   "product": "Water Bottle",
+   "category": "Home",
+   "quantity": 3,
+   "amount": 1497,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1022",
+   "date": "2026-08-03",
+   "customer": "Diya",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 1299,
+   "status": "Cancelled"
+  },
+  {
+   "id": "ORD-1023",
+   "date": "2026-08-06",
+   "customer": "Diya",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 3,
+   "amount": 3897,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1024",
+   "date": "2026-08-09",
+   "customer": "Anaya",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 2,
+   "amount": 698,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1025",
+   "date": "2026-08-12",
+   "customer": "Sara",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 3,
+   "amount": 3897,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1026",
+   "date": "2026-08-15",
+   "customer": "Kabir",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 2,
+   "amount": 2598,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1027",
+   "date": "2026-08-18",
+   "customer": "Meera",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 1299,
+   "status": "Pending"
+  },
+  {
+   "id": "ORD-1028",
+   "date": "2026-08-21",
+   "customer": "Meera",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 3,
+   "amount": 10497,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1029",
+   "date": "2026-08-24",
+   "customer": "Kabir",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 1299,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1030",
+   "date": "2026-08-27",
+   "customer": "Kabir",
+   "product": "Backpack",
+   "category": "Accessories",
+   "quantity": 2,
+   "amount": 3598,
+   "status": "Pending"
+  },
+  {
+   "id": "ORD-1031",
+   "date": "2026-08-30",
+   "customer": "Ishaan",
+   "product": "Backpack",
+   "category": "Accessories",
+   "quantity": 2,
+   "amount": 3598,
+   "status": "Cancelled"
+  },
+  {
+   "id": "ORD-1032",
+   "date": "2026-09-02",
+   "customer": "Meera",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 2,
+   "amount": 698,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1033",
+   "date": "2026-09-05",
+   "customer": "Meera",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 3499,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1034",
+   "date": "2026-09-08",
+   "customer": "Kabir",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 2,
+   "amount": 1798,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1035",
+   "date": "2026-09-11",
+   "customer": "Ishaan",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1036",
+   "date": "2026-09-14",
+   "customer": "Sara",
+   "product": "Backpack",
+   "category": "Accessories",
+   "quantity": 3,
+   "amount": 5397,
+   "status": "Cancelled"
+  },
+  {
+   "id": "ORD-1037",
+   "date": "2026-09-17",
+   "customer": "Aarav",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 3,
+   "amount": 1047,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1038",
+   "date": "2026-09-20",
+   "customer": "Ishaan",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 3,
+   "amount": 1047,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1039",
+   "date": "2026-09-23",
+   "customer": "Anaya",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 1299,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1040",
+   "date": "2026-09-26",
+   "customer": "Diya",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Cancelled"
+  },
+  {
+   "id": "ORD-1041",
+   "date": "2026-09-29",
+   "customer": "Diya",
+   "product": "Desk Lamp",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 1299,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1042",
+   "date": "2026-10-02",
+   "customer": "Aarav",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1043",
+   "date": "2026-10-05",
+   "customer": "Sara",
+   "product": "Backpack",
+   "category": "Accessories",
+   "quantity": 1,
+   "amount": 1799,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1044",
+   "date": "2026-10-08",
+   "customer": "Ishaan",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1045",
+   "date": "2026-10-11",
+   "customer": "Sara",
+   "product": "Water Bottle",
+   "category": "Home",
+   "quantity": 2,
+   "amount": 998,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1046",
+   "date": "2026-10-14",
+   "customer": "Anaya",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 2,
+   "amount": 1798,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1047",
+   "date": "2026-10-17",
+   "customer": "Kabir",
+   "product": "Water Bottle",
+   "category": "Home",
+   "quantity": 1,
+   "amount": 499,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1048",
+   "date": "2026-10-20",
+   "customer": "Rohan",
+   "product": "Water Bottle",
+   "category": "Home",
+   "quantity": 3,
+   "amount": 1497,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1049",
+   "date": "2026-10-23",
+   "customer": "Aarav",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 1,
+   "amount": 349,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1050",
+   "date": "2026-10-26",
+   "customer": "Kabir",
+   "product": "Backpack",
+   "category": "Accessories",
+   "quantity": 2,
+   "amount": 3598,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1051",
+   "date": "2026-10-29",
+   "customer": "Rohan",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 3,
+   "amount": 2697,
+   "status": "Cancelled"
+  },
+  {
+   "id": "ORD-1052",
+   "date": "2026-11-01",
+   "customer": "Rohan",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 3,
+   "amount": 2697,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1053",
+   "date": "2026-11-04",
+   "customer": "Meera",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 2,
+   "amount": 6998,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1054",
+   "date": "2026-11-07",
+   "customer": "Meera",
+   "product": "Backpack",
+   "category": "Accessories",
+   "quantity": 2,
+   "amount": 3598,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1055",
+   "date": "2026-11-10",
+   "customer": "Ishaan",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 3499,
+   "status": "Pending"
+  },
+  {
+   "id": "ORD-1056",
+   "date": "2026-11-13",
+   "customer": "Anaya",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 3499,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1057",
+   "date": "2026-11-16",
+   "customer": "Rohan",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1058",
+   "date": "2026-11-19",
+   "customer": "Sara",
+   "product": "Mechanical Keyboard",
+   "category": "Electronics",
+   "quantity": 3,
+   "amount": 10497,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1059",
+   "date": "2026-11-22",
+   "customer": "Sara",
+   "product": "Notebook Set",
+   "category": "Stationery",
+   "quantity": 2,
+   "amount": 698,
+   "status": "Delivered"
+  },
+  {
+   "id": "ORD-1060",
+   "date": "2026-11-25",
+   "customer": "Anaya",
+   "product": "Wireless Mouse",
+   "category": "Electronics",
+   "quantity": 1,
+   "amount": 899,
+   "status": "Delivered"
+  }
+ ]
+}
