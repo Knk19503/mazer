@@ -1,0 +1,7 @@
+/* Teal theme. #app makes these win over Mazer's styles whatever the load order. */
+#app { --bs-primary: #0f766e; --bs-primary-rgb: 15,118,110; }
+#app .btn-outline-primary { --bs-btn-color: #0f766e; --bs-btn-border-color: #0f766e; --bs-btn-hover-bg: #0f766e; --bs-btn-hover-border-color: #0f766e; --bs-btn-active-bg: #0f766e; --bs-btn-disabled-color: #6b7280; --bs-btn-disabled-border-color: #6b7280; }
+[data-bs-theme="dark"] #app .btn-outline-primary { --bs-btn-color: #5eead4; }
+#app .sidebar-wrapper .menu .sidebar-item.active > .sidebar-link { background-color: #0f766e; }
+#app .card.kpi { border-top: 4px solid #0f766e; }
+#app .progress-bar { background-color: #0f766e; }
