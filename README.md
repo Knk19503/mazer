@@ -11,7 +11,7 @@ A customisation of [Mazer](https://github.com/zuramai/mazer) by zuramai (MIT lic
 ## Setup
 Needs Node.js 18 or newer.
 
-    npm install
+    npx yarn@1.22.22 install
     npm run dev      # open the URL it prints
     npm run build    # production files in dist/
 
